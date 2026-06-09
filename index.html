@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scanly — Document Scanner for Mac · Support</title>
+<meta name="description" content="Support and help for Scanly, the webcam document scanner for Mac. Scan, OCR, and save searchable PDFs — all on-device.">
+<style>
+  :root{
+    --navy:#0e1730; --navy2:#16213f; --blue:#2e7af3; --blue-light:#4d8bff;
+    --ink:#1a2233; --muted:#5b6678; --line:#e6e9f0; --bg:#f6f8fc;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:72px 0 64px;text-align:center}
+  header img{width:104px;height:104px;border-radius:24px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+  header h1{font-size:40px;font-weight:700;margin:22px 0 8px;letter-spacing:-.5px}
+  header p{font-size:19px;color:#aebbd6;max-width:560px;margin:0 auto}
+  section{padding:54px 0}
+  h2{font-size:26px;font-weight:700;letter-spacing:-.3px;margin-bottom:8px}
+  .lead{color:var(--muted);margin-bottom:28px;font-size:17px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .card h3{font-size:17px;margin-bottom:5px}
+  .card p{color:var(--muted);font-size:15px}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 22px;margin-top:8px}
+  details{padding:18px 0;border-bottom:1px solid var(--line)}
+  details:last-child{border-bottom:none}
+  summary{font-weight:600;cursor:pointer;font-size:16px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";color:var(--blue);font-weight:700;margin-right:10px}
+  details[open] summary::before{content:"–"}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  .contact{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:18px;
+    padding:40px;text-align:center;margin-top:8px}
+  .contact h2{color:#fff}
+  .contact p{color:#aebbd6;margin-bottom:18px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;padding:13px 26px;border-radius:10px;
+    font-weight:600;font-size:16px}
+  .btn:hover{background:var(--blue-light);text-decoration:none}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 0 56px}
+  footer a{color:var(--muted)}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img src="icon.png" alt="Scanly app icon">
+      <h1>Scanly</h1>
+      <p>Turn your Mac, Studio Display, or any webcam into a fast, private document scanner.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section>
+      <h2>What Scanly does</h2>
+      <p class="lead">Hold up a document — Scanly finds the edges, straightens it, and makes the text searchable. Everything runs on your Mac.</p>
+      <div class="grid">
+        <div class="card"><h3>Live edge detection</h3><p>Finds and tracks the document in your camera in real time, with optional auto-capture.</p></div>
+        <div class="card"><h3>Perspective correction</h3><p>Straightens angled shots into clean, flat pages you can fine-tune by dragging the corners.</p></div>
+        <div class="card"><h3>Searchable PDFs</h3><p>On-device OCR embeds the text, so you can select and ⌘F-search your scans in Preview.</p></div>
+        <div class="card"><h3>Private by design</h3><p>All scanning and recognition happen on your Mac. Nothing is uploaded and there's no account.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>Which cameras can I use?</summary><p>Your Mac's built-in camera, a Studio Display camera, a Continuity Camera (iPhone), or any connected USB webcam. Pick the camera from the menu in the scan window.</p></details>
+        <details><summary>Where are my scanned documents stored?</summary><p>Locally on your Mac, inside the app's own folder. You can export any document as a PDF, or drag it out to Finder or Mail. Scanly never uploads your documents.</p></details>
+        <details><summary>Is my data sent anywhere?</summary><p>No. Edge detection, perspective correction, and text recognition all run on-device using Apple's frameworks. Scanly does not collect data, contain ads, or include any tracking.</p></details>
+        <details><summary>The camera preview is black or access was denied.</summary><p>Open <strong>System Settings → Privacy &amp; Security → Camera</strong> and make sure Scanly is allowed, then reopen the scan window. Scanly will pick up the change automatically.</p></details>
+        <details><summary>How do I make a multi-page document?</summary><p>Capture each page — they appear in the filmstrip at the bottom. Drag to reorder, rotate, or adjust the crop, then click Save. The pages are combined into one searchable PDF.</p></details>
+        <details><summary>What languages does text recognition support?</summary><p>English and Spanish are recognized out of the box.</p></details>
+      </div>
+    </section>
+
+    <section>
+      <div class="contact">
+        <h2>Need help?</h2>
+        <p>We're happy to help with anything about Scanly.</p>
+        <a class="btn" href="mailto:support@bajaskystudios.com">Email support@bajaskystudios.com</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; © 2026 Baja Sky Studios LLC
+    </div>
+  </footer>
+</body>
+</html>
